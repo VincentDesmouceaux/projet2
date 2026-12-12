@@ -1,4 +1,4 @@
-beautifulsoup4==4.12.3
+beautifulsoup4==4.15.0
 bs4==0.0.2
 certifi==2024.2.2
 charset-normalizer==3.5.3
