@@ -5,4 +5,4 @@ charset-normalizer==3.5.3
 idna==3.6
 requests==2.31.0
 soupsieve==4.1.4
-urllib3==2.2.0
+urllib3==2.8.0
